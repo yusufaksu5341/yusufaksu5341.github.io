@@ -703,7 +703,7 @@ img { image-rendering: auto; }
 
 .strip {
   display: grid;
-  grid-template-columns: 170px 200px 156px 120px 150px 110px 1fr;
+  grid-template-columns: 170px 220px 170px 150px 110px 1fr;
   height: 140px;
   border-top: 1px solid #000;
   background: #1b1a10;
@@ -793,26 +793,6 @@ img { image-rendering: auto; }
 .calendar td { padding: 1px 0; }
 .calendar td.today { background: var(--lime); color: #000; font-weight: bold; outline: 1px solid #000; }
 .calendar td.muted { color: #555; }
-
-/* faq */
-.faq {
-  background: #26261f;
-  color: #c8c8b4;
-  padding: 4px 6px;
-  font-size: 12px;
-}
-.faq-title {
-  display: block;
-  font-family: var(--f-title);
-  font-weight: normal;
-  font-size: 18px;
-  color: var(--lime);
-  margin-bottom: 2px;
-}
-.faq details { margin-bottom: 4px; }
-.faq summary { cursor: pointer; color: #e7e4dc; }
-.faq summary::marker { color: var(--lime); }
-.faq details[open] { color: #9e9e88; }
 
 /* CRT TV */
 .tv-zone {
