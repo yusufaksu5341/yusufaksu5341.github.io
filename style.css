@@ -1,0 +1,232 @@
+/* =========================================================
+   YUSUF.AKSU — grunge / ivy / early-web portfolio theme
+   ========================================================= */
+
+:root {
+  --page-bg:      #23231d;
+  --ink:          #000;
+  --lime:         #92a036;
+  --lime-soft:    #909f44;
+  --olive-top:    #796c2e;
+  --olive-bot:    #8e9b4f;
+  --mustard-tint: rgba(187, 151, 32, 0.28);
+  --stone-tint:   rgba(231, 228, 220, 0.75);
+  --stone-ink:    #676961;
+  --stone-ink2:   rgba(125, 128, 116, 0.75);
+  --moss:         #666b4f;
+  --rust:         #ad3818;
+  --blood:        #781818;
+  --charcoal:     rgba(51, 49, 48, 0.68);
+  --tv-text:      #d8dccb;
+
+  --f-body:  "Nova Cut", "Courier New", monospace;
+  --f-title: "Road Rage", "Courier New", monospace;
+  --f-hand:  "East Sea Dokdo", "Comic Sans MS", cursive;
+}
+
+* { box-sizing: border-box; }
+
+html, body { margin: 0; padding: 0; }
+
+body {
+  background: var(--page-bg);
+  color: var(--ink);
+  font-family: var(--f-body);
+  font-size: 16px;
+  min-height: 100vh;
+  padding: 16px 0 40px;
+}
+
+a { color: inherit; }
+
+img { image-rendering: auto; }
+
+::-webkit-scrollbar { width: 6px; height: 6px; }
+::-webkit-scrollbar-track { background: rgba(0, 0, 0, .25); }
+::-webkit-scrollbar-thumb { background: var(--lime); border: 1px solid #000; }
+
+/* ---------- textures (pure CSS, no images) ---------- */
+
+.ivy {
+  background-color: #2b2a14;
+  background-image:
+    radial-gradient(ellipse 9px 6px at 20% 30%, #9aa43c 40%, transparent 42%),
+    radial-gradient(ellipse 7px 10px at 70% 20%, #6f7a22 40%, transparent 42%),
+    radial-gradient(ellipse 10px 7px at 45% 75%, #b3b04a 40%, transparent 42%),
+    radial-gradient(ellipse 6px 9px at 85% 65%, #5d6a1c 40%, transparent 42%),
+    radial-gradient(ellipse 8px 5px at 10% 85%, #8c9636 40%, transparent 42%),
+    radial-gradient(circle at 50% 50%, #3a3818 0, #1d1c0c 70%);
+  background-size: 34px 30px, 41px 37px, 29px 33px, 47px 39px, 37px 27px, 100% 100%;
+}
+
+.grain::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  opacity: .18;
+  background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='140' height='140'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/></filter><rect width='100%' height='100%' filter='url(%23n)'/></svg>");
+  mix-blend-mode: multiply;
+}
+
+/* ---------- page frame ---------- */
+
+.site {
+  width: 1152px;
+  margin: 0 auto;
+}
+
+/* header */
+
+.topbar {
+  position: relative;
+  height: 98px;
+  border: 1px solid #000;
+  box-shadow: 2px 5px 15px #000;
+  overflow: hidden;
+}
+
+.logo {
+  position: absolute;
+  left: 14px;
+  top: 10px;
+  font-family: var(--f-title);
+  font-size: 46px;
+  line-height: 1;
+  color: #c8e04a;
+  letter-spacing: 1px;
+  text-shadow:
+    2px 2px 0 #2f3a06,
+    -1px -1px 0 #2f3a06,
+    3px 4px 0 #000;
+  transform: rotate(-4deg);
+  text-decoration: none;
+  z-index: 2;
+}
+.logo small {
+  display: block;
+  font-family: var(--f-body);
+  font-size: 11px;
+  letter-spacing: 3px;
+  color: #e7e4dc;
+  text-shadow: 1px 1px 0 #000;
+  margin: 4px 0 0 6px;
+}
+
+.nav {
+  position: absolute;
+  left: 233px;
+  right: 4px;
+  bottom: 0;
+  height: 40px;
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  z-index: 2;
+}
+
+.nav a {
+  font-family: var(--f-title);
+  font-size: 32px;
+  line-height: 1;
+  color: var(--lime);
+  text-decoration: none;
+  text-transform: uppercase;
+  text-shadow: 2px 2px 0 #000, -1px -1px 0 #1d1c0c;
+  padding: 0 4px;
+  animation: bob 2.4s ease-in-out infinite;
+  white-space: nowrap;
+}
+.nav a:nth-child(2) { animation-delay: -.3s; margin-bottom: -6px; }
+.nav a:nth-child(3) { animation-delay: -.6s; margin-bottom: -1px; }
+.nav a:nth-child(4) { animation-delay: -.9s; margin-bottom: 3px; }
+.nav a:nth-child(5) { animation-delay: -1.2s; margin-bottom: 7px; }
+.nav a:nth-child(6) { animation-delay: -1.5s; margin-bottom: 9px; }
+.nav a:nth-child(7) { animation-delay: -1.8s; margin-bottom: 9px; }
+.nav a:hover { color: #d8ef5a; filter: drop-shadow(0 0 4px #c8e04a); }
+
+@keyframes bob {
+  0%, 100% { transform: translateY(0) rotate(0deg); }
+  50%      { transform: translateY(-4px) rotate(-1.5deg); }
+}
+
+/* main framed container */
+
+.frame {
+  position: relative;
+  border: 15px solid transparent;
+  border-image: repeating-linear-gradient(
+      45deg,
+      #3d3c1c 0 4px, #6f7a22 4px 7px, #2b2a14 7px 10px, #9aa43c 10px 12px
+    ) 15;
+  box-shadow: 2px 5px 15px #000;
+  background: #2b2a1a;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: 170px 144px 1fr;
+  height: 533px;
+}
+
+.col {
+  position: relative;
+  border: 1px solid #000;
+  padding: 2px;
+  background-image: linear-gradient(to top, var(--olive-bot) 2%, var(--olive-top) 90%);
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+}
+
+.box {
+  border: 1px solid #000;
+  position: relative;
+  overflow: hidden;
+}
+
+.scroll { overflow-y: auto; overflow-x: hidden; }
+
+/* generic chunky title */
+.title-chunk {
+  font-family: var(--f-title);
+  font-size: 22px;
+  text-align: center;
+  color: #111;
+  text-shadow: 1px 1px 0 #c8c26a;
+  letter-spacing: 1px;
+  padding: 6px 2px 4px;
+  border-bottom: 1px solid #000;
+}
+
+.subhead {
+  font-family: var(--f-title);
+  font-size: 18px;
+  color: var(--lime-soft);
+  text-shadow: 1px 1px 0 #000;
+  margin: 0 0 2px;
+  display: block;
+}
+
+/* ---------- bottom strip ---------- */
+
+.strip {
+  display: grid;
+  grid-template-columns: 170px 96px 128px 136px 100px 180px 1fr;
+  height: 112px;
+  border-top: 1px solid #000;
+  background: #1b1a10;
+}
+
+.strip > * { border: 1px solid #000; position: relative; overflow: hidden; }
+
+/* ---------- responsive: stack on narrow screens ---------- */
+
+@media (max-width: 1180px) {
+  .site { width: auto; margin: 0 16px; }
+  .grid, .strip { grid-template-columns: 1fr; height: auto; }
+  .col { max-height: none; }
+  .nav { position: static; flex-wrap: wrap; height: auto; padding: 70px 8px 8px; gap: 6px; }
+  .nav a { font-size: 22px; margin: 0 !important; }
+  .topbar { height: auto; }
+}
