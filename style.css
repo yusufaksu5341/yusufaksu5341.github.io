@@ -941,7 +941,18 @@ img { image-rendering: auto; }
   .site { width: auto; margin: 0 16px; }
   .grid, .strip { grid-template-columns: 1fr; height: auto; }
   .col { max-height: none; }
-  .nav { position: static; flex-wrap: wrap; height: auto; padding: 70px 8px 8px; gap: 6px; }
+  .nav { position: static; flex-wrap: wrap; height: auto; padding: 84px 8px 8px; gap: 6px; }
   .nav a { font-size: 22px; margin: 0 !important; }
   .topbar { height: auto; }
+  .about { grid-template-columns: 1fr; }
+  .profile { padding-bottom: 0; }
+  .fav-song { margin-top: 12px; }
+  .whoami { border: 0; border-top: 1px solid #000; border-bottom: 1px solid #000; }
+  .who-boxes { height: 110px; }
+  .posts, .projects-list, .morelinks, .blinkies { max-height: 260px; }
+  .status, .projects { height: auto; }
+  .strip > * { min-height: 120px; }
+  .tv-zone { padding: 10px 0; }
+  .nokia img { width: 106px; }
+  .frame { border-width: 8px; }
 }
