@@ -221,21 +221,7 @@ img { image-rendering: auto; }
 .mood-face { color: #8a3cc8; display: inline-block; animation: spin 3s linear infinite; }
 .mood em { font-style: normal; font-size: 11px; color: #2b2a14; }
 
-.status { height: 197px; display: flex; flex-direction: column; flex-shrink: 0; }
-.status .title-chunk { font-size: 19px; padding: 9px 0 7px; }
-.posts { flex: 1; }
-.post {
-  margin: 2px;
-  padding: 3px 4px 6px;
-  background: var(--mustard-tint);
-  border-bottom: 1px solid #000;
-  font-size: 13px;
-  line-height: 1.25;
-}
-.post h3 { margin: 0 0 3px; font-size: 15px; font-weight: normal; text-decoration: underline; }
-.post p { margin: 0; }
-
-.gallery { height: 114px; flex-shrink: 0; background: #111; }
+.gallery { height: 150px; flex-shrink: 0; background: #111; }
 .gallery-track {
   display: flex;
   gap: 12px;
@@ -949,8 +935,8 @@ img { image-rendering: auto; }
   .fav-song { margin-top: 12px; }
   .whoami { border: 0; border-top: 1px solid #000; border-bottom: 1px solid #000; }
   .who-boxes { height: 110px; }
-  .posts, .projects-list, .morelinks, .blinkies { max-height: 260px; }
-  .status, .projects { height: auto; }
+  .projects-list, .morelinks, .blinkies { max-height: 260px; }
+  .projects { height: auto; }
   .strip > * { min-height: 120px; }
   .tv-zone { padding: 10px 0; }
   .nokia img { width: 106px; }
