@@ -565,7 +565,7 @@ img { image-rendering: auto; }
 
 /* who am i */
 .whoami {
-  background: var(--moss) url("assets/textures/stone.jpg") center / cover;
+  background: var(--moss);
   color: #1d1e18;
   border-left: 1px solid #000;
   border-right: 1px solid #000;
