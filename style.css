@@ -318,6 +318,29 @@ img { image-rendering: auto; }
 .projects-list li a:hover { color: var(--blood); text-decoration: underline; }
 .projects-list li small { display: block; font-size: 10px; color: #2b2a14; }
 
+.featured {
+  position: relative;
+  margin: 2px 0 6px;
+  padding: 4px 5px;
+  background: var(--mustard-tint);
+  border: 1px solid #000;
+  line-height: 1.15;
+}
+.featured b { display: block; font-weight: normal; color: var(--blood); text-decoration: underline; }
+.featured small { display: block; font-size: 10px; color: #2b2a14; }
+.badge-1 {
+  position: absolute;
+  right: -2px;
+  top: -4px;
+  font-family: var(--f-title);
+  font-size: 18px;
+  color: #ffd400;
+  text-shadow: 1px 1px 0 #000, -1px -1px 0 #000;
+  transform: rotate(12deg);
+  animation: blink 1s steps(2, start) infinite;
+}
+.job.star { border-left-color: #ffd400; background: rgba(255, 212, 0, .12); }
+
 .clock-widget { height: 105px; flex-shrink: 0; }
 .clock-title {
   height: 19px;
