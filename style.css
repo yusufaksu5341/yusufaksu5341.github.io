@@ -82,6 +82,7 @@ img { image-rendering: auto; }
 .topbar {
   position: relative;
   height: 98px;
+  background: #2b2a14 url("assets/textures/forest.jpg") center 38% / cover no-repeat !important;
   border: 1px solid #000;
   box-shadow: 2px 5px 15px #000;
   overflow: hidden;
@@ -156,10 +157,7 @@ img { image-rendering: auto; }
 .frame {
   position: relative;
   border: 15px solid transparent;
-  border-image: repeating-linear-gradient(
-      45deg,
-      #3d3c1c 0 4px, #6f7a22 4px 7px, #2b2a14 7px 10px, #9aa43c 10px 12px
-    ) 15;
+  border-image: url("assets/textures/frame.png") 6% / 1 / 0 round;
   box-shadow: 2px 5px 15px #000;
   background: #2b2a1a;
 }
@@ -430,9 +428,7 @@ img { image-rendering: auto; }
   grid-template-columns: 176px 1fr 110px 172px;
   grid-template-rows: minmax(0, 1fr);
   overflow: hidden;
-  background:
-    repeating-linear-gradient(90deg, rgba(0,0,0,.04) 0 2px, transparent 2px 9px),
-    linear-gradient(160deg, #8e8f80, #5b5d50);
+  background: #4b5048 url("assets/textures/grunge.jpg") top center / 100% auto;
 }
 .about-overlay {
   position: absolute;
@@ -569,7 +565,7 @@ img { image-rendering: auto; }
 
 /* who am i */
 .whoami {
-  background: var(--moss);
+  background: var(--moss) url("assets/textures/stone.jpg") center / cover;
   color: #1d1e18;
   border-left: 1px solid #000;
   border-right: 1px solid #000;
@@ -644,7 +640,7 @@ img { image-rendering: auto; }
 .skills {
   display: flex;
   flex-direction: column;
-  background: var(--charcoal);
+  background: linear-gradient(var(--charcoal), var(--charcoal)), url("assets/textures/metal.jpg") center / 100% 100%;
   border-right: 1px solid #000;
   font-size: 13px;
 }
@@ -686,9 +682,7 @@ img { image-rendering: auto; }
 .media {
   display: flex;
   flex-direction: column;
-  background:
-    linear-gradient(90deg, #5a5a46, #8a8b77 50%, #5a5a46),
-    #6a6b5a;
+  background: #6a6b5a url("assets/textures/metal.jpg") center / cover;
   font-size: 13px;
 }
 .media-head {
